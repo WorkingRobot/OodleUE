@@ -1,7 +1,7 @@
 
 //===================================================
 // Oodle2 Network header
-// (C) Copyright 2018-2022 Epic Games Tools LLC
+// (C)2026 Epic Games, Inc. All rights reserved
 //===================================================
 
 #ifndef __OODLE2_NET_H_INCLUDED__

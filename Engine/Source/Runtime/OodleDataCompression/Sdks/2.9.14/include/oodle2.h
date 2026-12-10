@@ -1,7 +1,7 @@
 
 //===================================================
 // Oodle2 Core header
-// (C) Copyright 1994-2022 Epic Games Tools LLC
+// (C)2026 Epic Games, Inc. All rights reserved
 //===================================================
 
 #ifndef __OODLE2_H_INCLUDED__

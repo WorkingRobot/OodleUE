@@ -1,7 +1,7 @@
 
 //===================================================
 // Oodle2 Base header
-// (C) Copyright 1994-2023 Epic Games Tools LLC
+// (C)2026 Epic Games, Inc. All rights reserved
 //===================================================
 
 #ifndef __OODLE2BASE_H_INCLUDED__
@@ -23,7 +23,7 @@
 
 #include <stdint.h>
 
-#define OOCOPYRIGHT "Copyright (C) 1994-2023, Epic Games Tools LLC"
+#define OOCOPYRIGHT "Copyright (C) 2026 Epic Games, Inc. All rights reserved"
 
 // Typedefs
 typedef int8_t OO_S8;
